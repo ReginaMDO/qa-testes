@@ -1,0 +1,12 @@
+{
+    "pessoaPadrao": {
+        "nome": "Ana Silva",
+        "dataNascimento": "2000-06-15",
+        "idade": 25
+    },
+    "pessoaParaEditar": {
+        "nome": "Almir Barros",
+        "dataNascimento": "1990-06-15",
+        "idade": 35
+    }
+}

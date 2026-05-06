@@ -1,0 +1,10 @@
+{
+    "transacaoPadrao": {
+        "descricao": "Compra de supermercado",
+        "valor": 150.75,
+        "data": "2026-05-05",
+        "tipo": "Despesa",
+        "pessoa": "Ana Silva",
+        "categoria": "Alimentação"
+    }
+}

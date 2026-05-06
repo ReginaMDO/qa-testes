@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["DOM", "ESNext"],
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    "types": ["vite/client"],
+    "skipLibCheck": true,
+    "noEmit": true,
+
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["src", "tests", "vite.config.ts"]
+}

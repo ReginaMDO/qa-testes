@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MinhasFinancas.UnitTests</name>
+    </assembly>
+    <members>
+        <member name="T:MinhasFinancas.UnitTests.Domain.CategoriaTests">
+            <summary>
+            Testes unitários para a entidade Categoria.
+            Foco: método PermiteTipo — regra de finalidade da categoria.
+            </summary>
+        </member>
+        <member name="T:MinhasFinancas.UnitTests.Domain.PessoaTests">
+            <summary>
+            Testes unitários para a entidade Pessoa.
+            Foco: cálculo de idade e regra de maioridade.
+            </summary>
+        </member>
+        <member name="T:MinhasFinancas.UnitTests.Domain.PessoaValidationTests">
+            <summary>
+            Testes unitários para PessoaValidation — valida a regra de data de nascimento.
+            </summary>
+        </member>
+        <member name="T:MinhasFinancas.UnitTests.Domain.TransacaoTests">
+            <summary>
+            Testes unitários para a entidade Transacao.
+            Foco: as duas regras de negócio críticas validadas nos setters internos:
+              1. Menor de idade não pode ter receita.
+              2. Categoria deve ser compatível com o tipo da transação.
+            </summary>
+        </member>
+        <member name="T:MinhasFinancas.UnitTests.Services.PessoaServiceTests">
+            <summary>
+            Testes unitários para PessoaService.
+            Dependências externas (repositórios) são mockadas com Moq.
+            </summary>
+        </member>
+        <member name="T:MinhasFinancas.UnitTests.Services.TransacaoServiceTests">
+            <summary>
+            Testes unitários para TransacaoService.
+            Inclui testes que cobrem as regras de negócio e documentam bugs conhecidos.
+            </summary>
+        </member>
+        <member name="M:MinhasFinancas.UnitTests.Services.TransacaoServiceTests.CreateAsync_DataNaoMapadaNoRetorno_BugDocumentado">
+            <summary>
+            BUG-001: TransacaoService.CreateAsync não mapeia o campo Data no DTO de retorno.
+            O campo retorna 0001-01-01 (valor padrão de DateTime) em vez da data enviada.
+            </summary>
+        </member>
+    </members>
+</doc>
